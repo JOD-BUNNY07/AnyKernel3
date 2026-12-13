@@ -15,7 +15,7 @@ device.name2=RMX2063
 device.name3=RMX2170
 device.name4=atoll
 device.name5=
-supported.versions=
+supported.versions=13-17
 supported.patchlevels=
 supported.vendorpatchlevels=
 '; } # end properties
@@ -39,30 +39,29 @@ PATCH_VBMETA_FLAG=auto;
 # boot install
 dump_boot; # use split_boot to skip ramdisk unpack, e.g. for devices with init_boot ramdisk
 
+
 ui_print " "
-ui_print "  __  __   ______    U  ___ u __        __ "
-ui_print "U|' \/ '|u|  ____|    \ / _ \ \ \      / / "
-ui_print "\| |\/| |/|  _|       | | | | | \    / /  "
-ui_print " | |  | | | |___  .-,_| |_| | |  \/\/  /   "
-ui_print " |_|  |_| |_____|  \_)-\___/   \_/\_/     "
-ui_print " <<,-,,-. <<   >>       \\      //       "
-ui_print "  (./  \.)(__)(__)     (__)    (__)      "
+ui_print "  _____  _    _          _   _ _______ ____  __  __ "
+ui_print " |  __ \| |  | |   /\   | \ | |__   __/ __ \|  \/  |"
+ui_print " | |__) | |__| |  /  \  |  \| |  | | | |  | | \  / |"
+ui_print " |  ___/|  __  | / /\ \ | . ` |  | | | |  | | |\/| |"
+ui_print " | |    | |  | |/ ____ \| |\  |  | | | |__| | |  | |"
+ui_print " |_|    |_|  |_/_/    \_\_| \_|  |_|  \____/|_|  |_|"
 ui_print " "
-ui_print "         />_____/ \ "
-ui_print "        /          \ "
-ui_print "       /  ^      ^  \ "
-ui_print "      <      oo      > "
-ui_print "       \    ____    / "
-ui_print "        \__________/ "
+ui_print "  -----------------------------------------------"
+ui_print "    B U N N Y  X  P H A N T O M  K E R N E L"
+ui_print "  -----------------------------------------------"
 ui_print " "
-ui_print "             M  E  O  W"
-ui_print "--------------------------------------"
-ui_print " Developer : JOD BUNNY"
-ui_print " Device    : RMX2061 (atoll)"
-ui_print " Variant   : KSU - NXT"
-ui_print " Status    : Experimental"
-ui_print "--------------------------------------"
+ui_print "  Developer : JOD BUNNY"
+ui_print "  Device    : RMX2061 (atoll)"
+ui_print "  Variant   : SUKISU-NOVA"
+ui_print "  Status    : Stable version"
 ui_print " "
+ui_print "  -----------------------------------------------"
+ui_print "       ENTER THE PHANTOM REALM"
+ui_print "  -----------------------------------------------"
+ui_print " "
+
 
 write_boot; # use flash_boot to skip ramdisk repack, e.g. for devices with init_boot ramdisk
 ## end boot install
